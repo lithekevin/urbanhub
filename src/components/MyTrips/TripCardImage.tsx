@@ -11,7 +11,7 @@ function TripCardImage(props: { cityName: string }) {                  //PER ORA
         const response = await axios.get('https://api.unsplash.com/photos/random', {
           params: {
             query: props.cityName + " from above",
-            client_id: '4rjvZvwzFuPY3uX3WAnf2Qb8eWkwvDys-sdsyvDdai0',
+            client_id: process.env.REACT_APP_UNSPLASH_ACCESS_KEY,
           },
         });
 

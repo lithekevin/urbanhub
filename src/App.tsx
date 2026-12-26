@@ -25,7 +25,6 @@ import {
 } from "./utils/tripCreation";
 
 const apiKey = process.env.REACT_APP_GOOGLE_MAPS_API_KEY;
-console.log(apiKey);
 
 function App() {
   return (

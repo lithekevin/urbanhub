@@ -11,7 +11,7 @@ function NavigationBar() {
     <Row justify="space-between" align="middle" style={{ width: "100%" }}>
       <Col>
         <Link to="/" style={{ textDecoration: 'none', color: 'black', display: "flex", alignItems: "center" }}>
-          <Image src="/logo(1).png" alt="logo" style={{ width: '50px', marginRight: '5px', marginBottom: '4px' }} preview={false}/>
+          <Image src="/logo-color.png" alt="logo" style={{ width: '50px', marginRight: '5px', marginBottom: '4px' }} preview={false}/>
           <Title 
             style={{ marginBottom: 0, marginTop: '6px', position: 'relative', top: '-3px', fontWeight: '600', fontSize: '36px', backgroundImage: 'radial-gradient(circle, #00AA70, #00987e, #008483, #00707e, #185b6f, #2f4858)', color: 'transparent', backgroundClip: 'text' }}
           >UrbanHUB</Title>

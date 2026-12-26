@@ -76,7 +76,7 @@ function GoogleMapsComponent(props: GoogleMapsComponentProps) {
             per_page: 1,
           },
           headers: {
-            Authorization: `Client-ID 4rjvZvwzFuPY3uX3WAnf2Qb8eWkwvDys-sdsyvDdai0`,
+            Authorization: `Client-ID ${process.env.REACT_APP_UNSPLASH_ACCESS_KEY}`,
           },
         }
       );
